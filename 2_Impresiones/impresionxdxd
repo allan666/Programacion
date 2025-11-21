@@ -1,0 +1,7 @@
+def preguntar_fruta():
+
+    print("¿Cuál es tu fruta preferida?")
+    respuesta = input("Escribe tu respuesta: ")
+    print("Tu respuesta fue:", respuesta)
+
+preguntar_fruta()
